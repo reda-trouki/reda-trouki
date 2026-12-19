@@ -17,8 +17,7 @@
 </div>
 
 <div align="center">
-  <img src="assets/heading-activity.svg" width="100%" alt="Commit history in 3D">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D view of my GitHub contributions">
+  <img src="assets/activity.svg" width="100%" alt="GitHub activity over the last year: contribution skyline, totals for commits, pull requests, issues and reviews, current streak, and language breakdown. Updated daily.">
 </div>
 
 <div align="center">
