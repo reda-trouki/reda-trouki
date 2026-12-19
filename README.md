@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/reda-trouki-85068820b"><img src="assets/btn-linkedin.svg" width="190" alt="LinkedIn"></a>&nbsp;
   <a href="https://github.com/reda-trouki"><img src="assets/btn-github.svg" width="190" alt="GitHub"></a>&nbsp;
+  <a href="https://redatrouki-portfolio.vercel.app/"><img src="assets/btn-portfolio.svg" width="190" alt="Portfolio"></a>&nbsp;
   <a href="mailto:trouki.reda@gmail.com"><img src="assets/btn-email.svg" width="190" alt="Email"></a>
 </p>
 
