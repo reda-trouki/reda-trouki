@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-label="Commit history in 3D"><title>Commit history in 3D</title><style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace} .s{font-family:'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif}
+.w{fill:#EAF4FF} .d{fill:#86AEDD} .a{fill:#FFB020} .g{fill:#6EE7A0} .c{fill:#5CC8FF} .n{fill:#061A36}
+</style><defs>
+    <radialGradient id="bgg" cx=".3" cy=".2" r="1"><stop offset="0" stop-color="#0B2D58"/><stop offset="1" stop-color="#061A36"/></radialGradient>
+    <pattern id="mi" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7DB7FF" stroke-opacity=".09"/></pattern>
+    <pattern id="ma" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#7DB7FF" stroke-opacity=".17"/></pattern>
+    <clipPath id="cl"><rect width="900" height="120" rx="12"/></clipPath>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#CFE6FF"/></marker></defs><g clip-path="url(#cl)"><rect width="900" height="120" fill="url(#bgg)"/><rect width="900" height="120" fill="url(#mi)"/><rect width="900" height="120" fill="url(#ma)"/></g><rect x="1" y="1" width="898" height="118" rx="12" fill="none" stroke="#CFE6FF" stroke-opacity=".55" stroke-width="2"/><rect x="10" y="10" width="880" height="100" rx="6" fill="none" stroke="#CFE6FF" stroke-opacity=".18"/><text x="30" y="34" font-size="11" letter-spacing="3" class="m d">SHEET 04  /  ACTIVITY</text><text x="30" y="86" font-size="30" font-weight="800" letter-spacing="2" class="s w">COMMIT HISTORY, IN 3D</text><text x="870" y="84" font-size="12" letter-spacing="2" text-anchor="end" class="m d">AUTO-GENERATED DAILY</text></svg>
